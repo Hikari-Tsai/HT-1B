@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="site/logo.svg" alt="HT-1B logo" width="120">
+</p>
+
 # HT-1B：標準訓練與電路求解流程
 
 [CL-1B 互動比較頁](output/cl1b-comparison.html) · [完整資料測試報告](output/full-corpus-test-report.md)
